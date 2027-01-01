@@ -1,2 +1,2 @@
 # rust_training_codes
-The Python education code I've learned is available here.
+The Rust education code I've learned is available here.
